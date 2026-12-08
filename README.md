@@ -9,11 +9,11 @@ An automated pipeline collects every live data, BI, marketing, CRM, pricing and 
 ## Latest findings
 
 <!-- FINDINGS:START -->
-*Auto-updated 2026-12-07 · 17 days tracked since 2026-11-20*
+*Auto-updated 2026-12-08 · 18 days tracked since 2026-11-20*
 
-- **1,100 live analyst postings** in Germany today; **182 new** in the last 7 days. Largest family: **Data Analyst**; most postings in **Frankfurt am Main**.
-- **60%** of postings don't ask for fluent German, and **6%** are written in English. Most English-friendly: Pricing (14% of ads in English).
-- Most requested tools: SQL (33%), Python (24%), Power BI (21%), SAP (20%), Excel (19%).
+- **1,104 live analyst postings** in Germany today; **165 new** in the last 7 days. Largest family: **Data Analyst**; most postings in **Frankfurt am Main**.
+- **59%** of postings don't ask for fluent German, and **7%** are written in English. Most English-friendly: Pricing (14% of ads in English).
+- Most requested tools: SQL (34%), Python (25%), Power BI (21%), SAP (19%), Excel (19%).
 - **23%** offer home office. Median advertised salary **€68k** (only 148 ads publish pay).
 <!-- FINDINGS:END -->
 
