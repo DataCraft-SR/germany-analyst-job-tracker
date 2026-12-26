@@ -9,12 +9,12 @@ An automated pipeline collects every live data, BI, marketing, CRM, pricing and 
 ## Latest findings
 
 <!-- FINDINGS:START -->
-*Auto-updated 2026-12-25 · 34 days tracked since 2026-11-20*
+*Auto-updated 2026-12-26 · 35 days tracked since 2026-11-20*
 
-- **1,112 live analyst postings** in Germany today; **138 new** in the last 7 days. Largest family: **Business Analyst**; most postings in **Frankfurt am Main**.
+- **1,105 live analyst postings** in Germany today; **122 new** in the last 7 days. Largest family: **Business Analyst**; most postings in **Frankfurt am Main**.
 - **59%** of postings don't ask for fluent German, and **7%** are written in English. Most English-friendly: Pricing (15% of ads in English).
 - Most requested tools: SQL (33%), Python (25%), Power BI (20%), SAP (18%), ETL / Data warehouse (17%).
-- **23%** offer home office. Median advertised salary **€65k** (only 177 ads publish pay).
+- **24%** offer home office. Median advertised salary **€65k** (only 177 ads publish pay).
 <!-- FINDINGS:END -->
 
 ## Why I built this
